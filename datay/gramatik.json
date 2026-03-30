@@ -1,0 +1,67 @@
+{
+  "words": [],
+  "grammar_topics": [
+    {
+      "title": "[A1.1] Личные местоимения (Personalpronomen)",
+      "level": "A1",
+      "content": "Личные местоимения заменяют существительные и указывают на лицо: ich (я), du (ты), er/sie/es (он/она/оно), wir (мы), ihr (вы), sie/Sie (они/Вы). \nМини-тест: Как сказать «мы» и «ты» на немецком?",
+      "examples": [
+        "ich",
+        "du",
+        "er / sie / es",
+        "wir",
+        "ihr",
+        "sie / Sie"
+      ],
+      "tags": ["grammar", "a1", "a1.1", "pronomen"]
+    },
+    {
+      "title": "[A1.1] Спряжение глаголов в Präsens",
+      "level": "A1",
+      "content": "В настоящем времени глагол меняет окончание в зависимости от местоимения: ich (-e), du (-st), er/sie/es (-t), wir (-en), ihr (-t), sie/Sie (-en). \nМини-тест: Проспрягайте глагол 'machen' для 'du' и 'ihr'.",
+      "examples": [
+        "ich mache",
+        "du machst",
+        "er/sie/es macht",
+        "wir machen",
+        "ihr macht",
+        "sie/Sie machen"
+      ],
+      "tags": ["grammar", "a1", "a1.1", "verben", "konjugation"]
+    },
+    {
+      "title": "[A1.1] Порядок слов: Глагол на 2-м месте",
+      "level": "A1",
+      "content": "В обычном повествовательном предложении спрягаемый глагол всегда стоит на втором месте. Подлежащее обычно стоит на первом или третьем месте. \nМини-тест: Поставьте слова в правильном порядке: (lernen / я / Deutsch).",
+      "examples": [
+        "Ich lerne Deutsch.",
+        "Heute lerne ich Deutsch.",
+        "Maria kommt aus Berlin."
+      ],
+      "tags": ["grammar", "a1", "a1.1", "satzbau"]
+    },
+    {
+      "title": "[A1.1] Артикли: Nominativ (der, die, das)",
+      "level": "A1",
+      "content": "Каждое существительное имеет род: мужской (der), женский (die) или средний (das). Артикль указывает на этот род в именительном падеже (Nominativ). \nМини-тест: Какой артикль у слов 'Tisch', 'Lampe' и 'Kind'?",
+      "examples": [
+        "der Sessel",
+        "die Wohnung",
+        "das Zimmer"
+      ],
+      "tags": ["grammar", "a1", "a1.1", "artikel", "nominativ"]
+    },
+    {
+      "title": "[A1.1] Вопросительные слова (W-Fragen)",
+      "level": "A1",
+      "content": "Вопросы, начинающиеся с вопросительного слова (wer, was, wie, woher), требуют глагола на втором месте. \nМини-тест: Как спросить «Кто это?» и «Откуда ты?»",
+      "examples": [
+        "Wer ist das?",
+        "Was machst du?",
+        "Wie heißt du?",
+        "Woher kommst du?"
+      ],
+      "tags": ["grammar", "a1", "a1.1", "fragen", "w-fragen"]
+    }
+  ]
+}

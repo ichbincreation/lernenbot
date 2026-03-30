@@ -1,0 +1,269 @@
+{
+  "words": [],
+  "grammar_topics": [
+    {
+      "title": "[A1.1] Артикли: der, die, das",
+      "level": "A1",
+      "content": "У существительных в немецком есть род и артикль: der, die или das. Артикль нужно учить вместе со словом.\nМини-тест: переведите 'это стол' и 'это книга'.",
+      "examples": [
+        "der Tisch",
+        "die Lampe",
+        "das Buch"
+      ],
+      "tags": ["grammar", "a1", "a1.1", "artikel"]
+    },
+    {
+      "title": "[A1.1] Личные местоимения и глагол sein",
+      "level": "A1",
+      "content": "Личные местоимения: ich, du, er, sie, es, wir, ihr, sie/Sie. Глагол sein спрягается не по правилу и нужен с самого начала.\nМини-тест: переведите 'я дома' и 'мы из Берлина'.",
+      "examples": [
+        "Ich bin müde.",
+        "Du bist hier.",
+        "Wir sind aus Berlin."
+      ],
+      "tags": ["grammar", "a1", "a1.1", "pronomen", "sein"]
+    },
+    {
+      "title": "[A1.1] Порядок слов и вопросы",
+      "level": "A1",
+      "content": "В обычном предложении сказуемое стоит на втором месте. В вопросах без вопросительного слова глагол идёт первым.\nМини-тест: составьте вопросы 'Ты живешь здесь?' и 'Откуда ты?'.",
+      "examples": [
+        "Ich komme aus Polen.",
+        "Kommst du aus Polen?",
+        "Wo wohnst du?"
+      ],
+      "tags": ["grammar", "a1", "a1.1", "satzbau", "fragen"]
+    },
+    {
+      "title": "[A1.2] Präsens: правильные и сильные глаголы",
+      "level": "A1",
+      "content": "В Präsens основа глагола получает личное окончание. У некоторых глаголов меняется корневая гласная во 2-м и 3-м лице.\nМини-тест: проспрягайте 'machen' для ich и wir, а 'fahren' для du и er.",
+      "examples": [
+        "Ich mache Sport.",
+        "Wir arbeiten heute.",
+        "Er fährt nach Hause."
+      ],
+      "tags": ["grammar", "a1", "a1.2", "prasens", "verben"]
+    },
+    {
+      "title": "[A1.2] Глагол haben и выражение обладания",
+      "level": "A1",
+      "content": "Глагол haben используется для обладания, возраста, состояния и позже для образования Perfekt у многих глаголов.\nМини-тест: переведите 'у меня есть время' и 'у нас есть вопрос'.",
+      "examples": [
+        "Ich habe Zeit.",
+        "Sie hat einen Termin.",
+        "Wir haben eine Idee."
+      ],
+      "tags": ["grammar", "a1", "a1.2", "haben"]
+    },
+    {
+      "title": "[A1.2] Akkusativ: прямое дополнение",
+      "level": "A1",
+      "content": "Akkusativ отвечает на вопрос 'кого? что?' и часто стоит после глагола как прямое дополнение. Артикли меняются: den, die, das, einen, eine.\nМини-тест: переведите 'я вижу мужчину' и 'она покупает книгу'.",
+      "examples": [
+        "Ich sehe den Mann.",
+        "Sie kauft ein Buch.",
+        "Wir haben eine Katze."
+      ],
+      "tags": ["grammar", "a1", "a1.2", "akkusativ"]
+    },
+    {
+      "title": "[A2.1] Модальные глаголы",
+      "level": "A2",
+      "content": "Модальный глагол стоит на втором месте, а смысловой инфинитив уходит в конец предложения. Самые частые: können, müssen, wollen, dürfen, sollen.\nМини-тест: переведите 'я могу прийти' и 'мы должны учиться'.",
+      "examples": [
+        "Ich kann heute kommen.",
+        "Wir müssen Deutsch lernen.",
+        "Darf ich hereinkommen?"
+      ],
+      "tags": ["grammar", "a2", "a2.1", "modalverben"]
+    },
+    {
+      "title": "[A2.1] Perfekt с haben и sein",
+      "level": "A2",
+      "content": "Perfekt образуется из вспомогательного глагола haben или sein и Partizip II. Sein чаще берётся с движением и изменением состояния.\nМини-тест: переведите 'я работал' и 'она пришла'.",
+      "examples": [
+        "Ich habe gearbeitet.",
+        "Er hat das Buch gelesen.",
+        "Sie ist nach Hause gegangen."
+      ],
+      "tags": ["grammar", "a2", "a2.1", "perfekt"]
+    },
+    {
+      "title": "[A2.1] Отделяемые глаголы",
+      "level": "A2",
+      "content": "У отделяемых глаголов приставка в Präsens уходит в конец предложения. В Perfekt она остаётся при Partizip II: aufmachen -> aufgemacht.\nМини-тест: переведите 'я звоню тебе' и 'мы убрали комнату'.",
+      "examples": [
+        "Ich rufe dich an.",
+        "Er steht um sechs Uhr auf.",
+        "Wir haben das Zimmer aufgeräumt."
+      ],
+      "tags": ["grammar", "a2", "a2.1", "trennbare_verben"]
+    },
+    {
+      "title": "[A2.2] Dativ: кому? чему?",
+      "level": "A2",
+      "content": "Dativ часто используется после определённых глаголов и предлогов и отвечает на вопрос 'кому? чему?'. Артикли меняются: dem, der, dem, einem, einer.\nМини-тест: переведите 'я помогаю мужчине' и 'я даю ребёнку книгу'.",
+      "examples": [
+        "Ich helfe dem Mann.",
+        "Sie gibt dem Kind ein Buch.",
+        "Wir wohnen bei unseren Freunden."
+      ],
+      "tags": ["grammar", "a2", "a2.2", "dativ"]
+    },
+    {
+      "title": "[A2.2] Возвратные глаголы",
+      "level": "A2",
+      "content": "Возвратные глаголы употребляются с mich, dich, sich, uns, euch, sich. Возвратное местоимение согласуется с подлежащим.\nМини-тест: переведите 'я интересуюсь музыкой' и 'он отдыхает'.",
+      "examples": [
+        "Ich interessiere mich für Musik.",
+        "Du beeilst dich.",
+        "Er erholt sich am Wochenende."
+      ],
+      "tags": ["grammar", "a2", "a2.2", "reflexiv"]
+    },
+    {
+      "title": "[A2.2] Придаточные с weil и dass",
+      "level": "A2",
+      "content": "В придаточных после weil и dass спрягаемый глагол уходит в конец. Главное и придаточное предложение отделяются запятой.\nМини-тест: переведите 'я остаюсь дома, потому что я устал' и 'я знаю, что ты прав'.",
+      "examples": [
+        "Ich bleibe zu Hause, weil ich krank bin.",
+        "Ich weiß, dass du recht hast.",
+        "Sie lernt Deutsch, weil sie in Berlin arbeitet."
+      ],
+      "tags": ["grammar", "a2", "a2.2", "nebensatz", "weil", "dass"]
+    },
+    {
+      "title": "[B1.1] Präteritum: sein, haben, modalverben",
+      "level": "B1",
+      "content": "В разговоре чаще используют Perfekt, но sein, haben и модальные глаголы часто идут в Präteritum. Эти формы надо узнавать автоматически.\nМини-тест: переведите 'я был дома' и 'мы хотели поговорить'.",
+      "examples": [
+        "Ich war gestern zu Hause.",
+        "Wir hatten keine Zeit.",
+        "Sie wollte nicht mitkommen."
+      ],
+      "tags": ["grammar", "b1", "b1.1", "prateritum"]
+    },
+    {
+      "title": "[B1.1] Сравнительная и превосходная степень",
+      "level": "B1",
+      "content": "Сравнительная степень обычно образуется через -er, а превосходная через am ... -sten или с определённым артиклем. Некоторые формы нерегулярны.\nМини-тест: переведите 'эта задача легче' и 'это самый важный день'.",
+      "examples": [
+        "Deutsch ist leichter als gedacht.",
+        "Heute ist es wärmer.",
+        "Das ist der wichtigste Punkt."
+      ],
+      "tags": ["grammar", "b1", "b1.1", "komparativ", "superlativ"]
+    },
+    {
+      "title": "[B1.1] Относительные предложения",
+      "level": "B1",
+      "content": "Относительные предложения уточняют существительное и вводятся через der, die, das и их падежные формы. Глагол в придаточном идёт в конец.\nМини-тест: переведите 'это женщина, которая живёт здесь' и 'это книга, которую я купил'.",
+      "examples": [
+        "Das ist der Mann, der hier arbeitet.",
+        "Das ist die Frau, die in Berlin wohnt.",
+        "Das ist das Buch, das ich gekauft habe."
+      ],
+      "tags": ["grammar", "b1", "b1.1", "relativsatz"]
+    },
+    {
+      "title": "[B1.2] Konjunktiv II: желания и вежливость",
+      "level": "B1",
+      "content": "Konjunktiv II выражает желание, нереальную ситуацию или вежливую просьбу. Часто используется würde + Infinitiv, а также формы hätte, wäre, könnte.\nМини-тест: переведите 'я бы хотел кофе' и 'не могли бы вы помочь?'.",
+      "examples": [
+        "Ich würde gern einen Kaffee trinken.",
+        "Könnten Sie mir helfen?",
+        "An deiner Stelle würde ich warten."
+      ],
+      "tags": ["grammar", "b1", "b1.2", "konjunktiv2"]
+    },
+    {
+      "title": "[B1.2] Passiv: главное действие, а не исполнитель",
+      "level": "B1",
+      "content": "Passiv образуется с werden + Partizip II и ставит в центр действие, а не того, кто его делает. Если исполнитель нужен, используют von + Dativ.\nМини-тест: переведите 'дом строится' и 'письмо было написано'.",
+      "examples": [
+        "Das Haus wird gebaut.",
+        "Der Brief wurde geschrieben.",
+        "Die Tür wird von einem Mechaniker repariert."
+      ],
+      "tags": ["grammar", "b1", "b1.2", "passiv"]
+    },
+    {
+      "title": "[B1.2] Инфинитив с zu и um ... zu",
+      "level": "B1",
+      "content": "Инфинитивные конструкции с zu используются, когда подлежащее в обеих частях совпадает. Конструкция um ... zu показывает цель.\nМини-тест: переведите 'я пытаюсь понять' и 'я учу немецкий, чтобы работать в Германии'.",
+      "examples": [
+        "Ich versuche, den Text zu verstehen.",
+        "Er hat vergessen, den Termin abzusagen.",
+        "Ich lerne Deutsch, um in Deutschland zu arbeiten."
+      ],
+      "tags": ["grammar", "b1", "b1.2", "infinitiv", "um_zu"]
+    },
+    {
+      "title": "[B2.1] Plusquamperfekt: что было раньше",
+      "level": "B2",
+      "content": "Plusquamperfekt показывает действие, которое произошло до другого действия в прошлом. Оно образуется с hatte или war + Partizip II.\nМини-тест: переведите 'когда я пришёл, он уже ушёл' и 'она уже закончила, прежде чем начался урок'.",
+      "examples": [
+        "Als ich ankam, war er schon gegangen.",
+        "Sie hatte das Essen vorbereitet, bevor die Gäste kamen.",
+        "Wir hatten das Problem schon besprochen."
+      ],
+      "tags": ["grammar", "b2", "b2.1", "plusquamperfekt"]
+    },
+    {
+      "title": "[B2.1] Логические связки: obwohl, trotzdem, deshalb",
+      "level": "B2",
+      "content": "obwohl вводит придаточное с контрастом, trotzdem связывает два главных предложения, deshalb выражает причину и следствие. Их важно не путать по структуре.\nМини-тест: переведите 'хотя я устал, я работаю' и 'я устал, поэтому я иду домой'.",
+      "examples": [
+        "Obwohl ich müde bin, arbeite ich weiter.",
+        "Ich bin müde, trotzdem lerne ich noch.",
+        "Ich bin krank, deshalb bleibe ich zu Hause."
+      ],
+      "tags": ["grammar", "b2", "b2.1", "konnektoren"]
+    },
+    {
+      "title": "[B2.1] Partizip I и II как прилагательные",
+      "level": "B2",
+      "content": "Partizip I и Partizip II могут использоваться как определения перед существительным. Такие конструкции делают речь более компактной и книжной.\nМини-тест: переведите 'работающие люди' и 'написанное письмо'.",
+      "examples": [
+        "die arbeitenden Menschen",
+        "das geschriebene Wort",
+        "ein gut bezahlter Job"
+      ],
+      "tags": ["grammar", "b2", "b2.1", "partizip", "adjektiv"]
+    },
+    {
+      "title": "[B2.2] Konjunktiv I: косвенная речь",
+      "level": "B2",
+      "content": "Konjunktiv I часто используется в новостях и косвенной речи, когда нужно передать чужие слова без прямой цитаты. Если форма неясна, иногда используют Konjunktiv II.\nМини-тест: переведите 'он говорит, что он болен' в косвенной речи.",
+      "examples": [
+        "Er sagt, er sei krank.",
+        "Die Zeitung schreibt, der Minister habe reagiert.",
+        "Sie meint, sie komme später."
+      ],
+      "tags": ["grammar", "b2", "b2.2", "konjunktiv1", "indirekte_rede"]
+    },
+    {
+      "title": "[B2.2] Zustandspassiv и Vorgangspassiv",
+      "level": "B2",
+      "content": "Vorgangspassiv с werden показывает процесс, а Zustandspassiv с sein показывает результат или состояние после действия.\nМини-тест: переведите 'дверь открывается' и 'дверь открыта'.",
+      "examples": [
+        "Die Tür wird geöffnet.",
+        "Die Tür ist geöffnet.",
+        "Das Haus wird renoviert, jetzt ist es fast fertig."
+      ],
+      "tags": ["grammar", "b2", "b2.2", "passiv", "zustandspassiv"]
+    },
+    {
+      "title": "[B2.2] Номинализация в формальной речи",
+      "level": "B2",
+      "content": "В формальной и письменной речи часто заменяют глагол или прилагательное существительным. Это делает стиль более официальным и компактным.\nМини-тест: преобразуйте 'man analysiert den Text' в форму с существительным.",
+      "examples": [
+        "die Analyse des Textes",
+        "nach der Entscheidung",
+        "zur Verbesserung der Situation"
+      ],
+      "tags": ["grammar", "b2", "b2.2", "nominalisierung", "schriftlich"]
+    }
+  ]
+}

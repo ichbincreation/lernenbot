@@ -1,0 +1,180 @@
+{
+  "words": [
+    {
+      "word": "Abholschein",
+      "article": "der",
+      "transcription": "Ап-холь-шайн",
+      "translation": "извещение о получении посылки",
+      "example": "Ich brauche den Abholschein, um mein Paket abzuholen.",
+      "example_translation": "Мне нужно извещение, чтобы забрать свою посылку.",
+      "grammar": "Мужской род. Множественное число: Abholscheine.",
+      "related_grammar": ["Infinitiv mit zu", "Akkusativ"],
+      "notes": "Часто встречается в теме почты.",
+      "source": "Lektion 14, Wortschatz"
+    },
+    {
+      "word": "Datei",
+      "article": "die",
+      "transcription": "да-тАй",
+      "translation": "файл",
+      "example": "Ich muss diese Datei aus dem Internet herunterladen.",
+      "example_translation": "Мне нужно скачать этот файл из интернета.",
+      "grammar": "Женский род. Множественное число: Dateien.",
+      "related_grammar": ["Глаголы с отделяемыми приставками"],
+      "notes": "Herunterladen — глагол с отделяемой приставкой.",
+      "source": "Lektion 14, Wortschatz"
+    },
+    {
+      "word": "Wecker",
+      "article": "der",
+      "transcription": "вЭк-а",
+      "translation": "будильник",
+      "example": "Wie kann ich на моем Handy den Wecker einstellen?",
+      "example_translation": "Как я могу установить будильник на своем телефоне?",
+      "grammar": "Мужской род. Множественное число совпадает с единственным: die Wecker.",
+      "related_grammar": ["Akkusativ", "Глаголы с отделяемыми приставками"],
+      "notes": "Einstellen — устанавливать/настраивать.",
+      "source": "Lektion 14, Wortschatz"
+    },
+    {
+      "word": "Konto",
+      "article": "das",
+      "transcription": "кОн-то",
+      "translation": "счет в банке",
+      "example": "Dein Konto bei uns ist komplett kostenlos.",
+      "example_translation": "Твой счет у нас полностью бесплатный.",
+      "grammar": "Средний род. Множественное число: Konten.",
+      "related_grammar": ["Прилагательные"],
+      "notes": "Важное слово для Lektion 15 (Банк).",
+      "source": "Lektion 15, Wortschatz"
+    },
+    {
+      "word": "überweisen",
+      "article": "",
+      "transcription": "ибер-вАйзэн",
+      "translation": "переводить (деньги)",
+      "example": "Kann man am Geldautomat auch Geld überweisen?",
+      "example_translation": "Можно ли в банкомате также переводить деньги?",
+      "grammar": "Глагол. Perfekt: hat überwiesen.",
+      "related_grammar": ["Модальные глаголы"],
+      "notes": "Неотделяемая приставка über-.",
+      "source": "Lektion 15, Wortschatz"
+    },
+    {
+      "word": "abheben",
+      "article": "",
+      "transcription": "Ап-хэбэн",
+      "translation": "снимать (наличные)",
+      "example": "Am Geldautomaten kannst du Geld abheben.",
+      "example_translation": "В банкомате ты можешь снять деньги.",
+      "grammar": "Глагол с отделяемой приставкой ab-. Perfekt: hat abgehoben.",
+      "related_grammar": ["Глаголы с отделяемыми приставками"],
+      "notes": "Antonym: einzahlen (вносить деньги).",
+      "source": "Lektion 15, Wortschatz"
+    },
+    {
+      "word": "Sessel",
+      "article": "der",
+      "transcription": "зЭссэль",
+      "translation": "кресло",
+      "example": "Gefällt dir die Farbe des Sessels?",
+      "example_translation": "Тебе нравится цвет кресла?",
+      "grammar": "Мужской род. Genitiv: des Sessels.",
+      "related_grammar": ["Genitiv"],
+      "notes": "В Genitiv добавляется окончание -s.",
+      "source": "Lektion 2, Грамматика Genitiv"
+    },
+    {
+      "word": "wegen",
+      "article": "",
+      "transcription": "вЕгэн",
+      "translation": "из-за / по причине",
+      "example": "Wegen des Termins habe ich keine Zeit.",
+      "example_translation": "Из-за встречи у меня нет времени.",
+      "grammar": "Предлог, требующий Genitiv.",
+      "related_grammar": ["Genitiv"],
+      "notes": "Wegen + des (муж.род) / der (жен.род).",
+      "source": "Lektion 2, Грамматика"
+    },
+    {
+      "word": "obwohl",
+      "article": "",
+      "transcription": "оп-вОль",
+      "translation": "хотя",
+      "example": "Ich gehe ins Bett, obwohl ich не müde bin.",
+      "example_translation": "Я иду спать, хотя я не устал.",
+      "grammar": "Союз, вводящий придаточное предложение. Глагол уходит в конец.",
+      "related_grammar": ["Порядок слов в придаточном предложении"],
+      "notes": "Противоположность союзу weil.",
+      "source": "Lektion 1, Грамматика"
+    },
+    {
+      "word": "schrecklich",
+      "article": "",
+      "transcription": "шрЭк-лих",
+      "translation": "ужасно / ужасный",
+      "example": "Das tut mir schrecklich leid.",
+      "example_translation": "Мне ужасно жаль.",
+      "grammar": "Прилагательное / наречие.",
+      "related_grammar": ["Наречия"],
+      "notes": "Часто используется для усиления эмоций.",
+      "source": "тетрадь, список слов"
+    },
+    {
+      "word": "klug",
+      "article": "",
+      "transcription": "клуг",
+      "translation": "умный",
+      "example": "Frauen sind klüger als Männer.",
+      "example_translation": "Женщины умнее мужчин.",
+      "grammar": "Прилагательное. Сравнительная степень: klüger.",
+      "related_grammar": ["Сравнение прилагательных"],
+      "notes": "При сравнении добавляется умлаут.",
+      "source": "тетрадь, список слов"
+    },
+    {
+      "word": "warten auf",
+      "article": "",
+      "transcription": "вАртэн ауф",
+      "translation": "ждать (кого-то/что-то)",
+      "example": "Ich warte auf meine Freundin.",
+      "example_translation": "Я жду свою подругу.",
+      "grammar": "Глагол с предлогом. Управление: auf + Akkusativ.",
+      "related_grammar": ["Управление глаголов"],
+      "notes": "Один из самых важных глаголов в таблице управления.",
+      "source": "таблица Verben mit Präpositionen"
+    },
+    {
+      "word": "Angст haben vor",
+      "article": "",
+      "transcription": "анкст хАбэн фор",
+      "translation": "бояться (чего-то/кого-то)",
+      "example": "Ich habe Angst vor Hunden.",
+      "example_translation": "Я боюсь собак.",
+      "grammar": "Выражение с предлогом. Управление: vor + Dativ.",
+      "related_grammar": ["Управление глаголов", "Dativ"],
+      "notes": "Vor всегда требует Dativ в этой связке.",
+      "source": "таблица Verben mit Präpositionen"
+    },
+    {
+      "word": "ausmachen",
+      "article": "",
+      "transcription": "Аус-мАхэн",
+      "translation": "выключать / договариваться",
+      "example": "Es ist wichtig, das Licht auszumachen.",
+      "example_translation": "Важно выключать свет.",
+      "grammar": "Глагол с отделяемой приставкой. Инфинитив с zu: auszumachen.",
+      "related_grammar": ["Infinitiv mit zu", "Глаголы с отделяемыми приставками"],
+      "notes": "zu ставится между приставкой и корнем.",
+      "source": "Lektion 2, Грамматика Infinitiv mit zu"
+    }
+  ],
+  "grammar_topics": [
+    "Genitiv (Родительный падеж) — принадлежность и предлог wegen.",
+    "Infinitiv mit zu — конструкции после Es ist wichtig/schwierig и т.д..",
+    "Verben mit Präpositionen — управление глаголов (Akkusativ/Dativ).",
+    "Indefinitpronomen — слова alle, viele, несколько, manche, немногие.",
+    "Nebensätze mit obwohl — порядок слов, где глагол стоит в конце.",
+    "Trennbare Verben — глаголы с приставками в инфинитивных оборотах (abzuholen, auszumachen)."
+  ]
+}

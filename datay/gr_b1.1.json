@@ -1,0 +1,61 @@
+{
+  "words": [],
+  "grammar_topics": [
+    {
+      "title": "[B1.1] Konjunktiv II: würde + Infinitiv",
+      "level": "B1",
+      "content": "Используется для выражения вежливых просьб, советов или нереальных желаний. Формула: würde + инфинитив глагола в конце предложения.\nМини-тест: Как вежливо попросить «Я бы хотел чашку чая»?",
+      "examples": [
+        "Ich würde gern nach Deutschland reisen.",
+        "Würden Sie mir bitte helfen?",
+        "Ich hätte gern mehr Zeit.",
+        "Wäre es möglich, morgen zu kommen?"
+      ],
+      "tags": ["grammar", "b1", "b1.1", "konjunktiv2"]
+    },
+    {
+      "title": "[B1.1] Относительные предложения (Relativsätze)",
+      "level": "B1",
+      "content": "Описывают существительное в главном предложении. Относительное местоимение (der, die, das) зависит от рода слова и его падежа в придаточном предложении. Глагол уходит в конец.\nМини-тест: Продолжите фразу «Это мужчина, (которого) я знаю» — Das ist der Mann, ...",
+      "examples": [
+        "Das ist der Mann, der neben mir wohnt. (Nominativ)",
+        "Dort ist die Frau, die ich gestern getroffen habe. (Akkusativ)",
+        "Das ist das Kind, dem я помог. (Dativ)"
+      ],
+      "tags": ["grammar", "b1", "b1.1", "relativsatz"]
+    },
+    {
+      "title": "[B1.1] Пассивный залог (Passiv Präsens)",
+      "level": "B1",
+      "content": "Используется, когда действие важнее того, кто его совершает. Формула: werden (в нужной форме) + Partizip II в конце предложения.\nМини-тест: Переведите «Дом строится» (bauen).",
+      "examples": [
+        "Das Auto wird repariert.",
+        "Die Hausaufgaben werden gemacht.",
+        "Hier wird nur Deutsch gesprochen."
+      ],
+      "tags": ["grammar", "b1", "b1.1", "passiv"]
+    },
+    {
+      "title": "[B1.1] Местоименные наречия: da(r)- / wo(r)-",
+      "level": "B1",
+      "content": "Если глагол требует предлога, для вопросов о предметах используем wo(r) + предлог, а для указания на это — da(r) + предлог. Например, träumen von (мечтать о). \nМини-тест: Как спросить «О чем ты мечтаешь?» и ответить «Об этом».",
+      "examples": [
+        "Wovon träumst du? — Davon.",
+        "Worauf wartest du? — Darauf.",
+        "Wofür interessierst du dich? — Dafür."
+      ],
+      "tags": ["grammar", "b1", "b1.1", "pronominaladverbien"]
+    },
+    {
+      "title": "[B1.1] Указательные местоимения: derselbe, dasselbe, dieselbe",
+      "level": "B1",
+      "content": "Указывают на один и тот же идентичный предмет. Склоняются обе части слова (как артикль + прилагательное). \nМини-тест: Переведите «Мы читаем ту же самую книгу» (das Buch).",
+      "examples": [
+        "Wir wohnen im selben Haus.",
+        "Sie trägt dieselbe Tasche wie gestern.",
+        "Das ist dasselbe Ergebnis."
+      ],
+      "tags": ["grammar", "b1", "b1.1", "pronomen"]
+    }
+  ]
+}

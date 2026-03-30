@@ -1,0 +1,65 @@
+{
+  "words": [],
+  "grammar_topics": [
+    {
+      "title": "[A2.1] Дательный падеж (Dativ): Артикли",
+      "level": "A2",
+      "content": "Dativ отвечает на вопросы «Wem?» (Кому?) и «Wo?» (Где?). Артикли меняются: der/das → dem, die → der, Plural die → den (+ окончание -n у существительного).\nМини-тест: Переведите «Я в комнате» (das Zimmer).",
+      "examples": [
+        "Ich bin in dem (im) Zimmer.",
+        "Er hilft der Frau.",
+        "Das gefällt dem Kind.",
+        "Ich spreche mit den Freunden."
+      ],
+      "tags": ["grammar", "a2", "a2.1", "dativ", "artikel"]
+    },
+    {
+      "title": "[A2.1] Глаголы с Dativ",
+      "level": "A2",
+      "content": "Некоторые глаголы всегда требуют после себя Dativ: helfen (помогать), danken (благодарить), gefallen (нравиться), gehören (принадлежать).\nМини-тест: Переведите «Книга принадлежит мне» (gehören).",
+      "examples": [
+        "Ich helfe dir.",
+        "Wir danken вам (ihnen).",
+        "Das Kleid gefällt mir.",
+        "Das Auto gehört dem Vater."
+      ],
+      "tags": ["grammar", "a2", "a2.1", "verben", "dativ"]
+    },
+    {
+      "title": "[A2.1] Предлоги с Dativ: mit, nach, von, zu...",
+      "level": "A2",
+      "content": "Эти предлоги всегда требуют Dativ: mit (с), nach (после/в), von (от/о), zu (к), aus (из), seit (с тех пор как), bei (у).\nМини-тест: Переведите «Я еду к другу» (zu + der Freund).",
+      "examples": [
+        "Ich fahre mit dem Zug.",
+        "Nach dem Kurs gehe ich nach Hause.",
+        "Ich komme von der Arbeit.",
+        "Er ist bei dem (beim) Arzt."
+      ],
+      "tags": ["grammar", "a2", "a2.1", "praepositionen", "dativ"]
+    },
+    {
+      "title": "[A2.1] Прошедшее время Perfekt: sein или haben",
+      "level": "A2",
+      "content": "Perfekt = haben/sein + Partizip II. 'Sein' используется при движении (kommen, gehen) или смене состояния (aufwachen). Остальные глаголы — с 'haben'.\nМини-тест: Переведите «Я вчера много работал» (arbeiten).",
+      "examples": [
+        "Ich bin nach Berlin gefahren.",
+        "Er hat Pizza gegessen.",
+        "Wir sind spät gekommen.",
+        "Hast du das gemacht?"
+      ],
+      "tags": ["grammar", "a2", "a2.1", "perfekt", "verben"]
+    },
+    {
+      "title": "[A2.1] Предлоги места (Wechselpräpositionen)",
+      "level": "A2",
+      "content": "Предлоги in, an, auf, unter, über, vor, hinter, neben, zwischen требуют Dativ для вопроса «Wo?» (Где?) и Akkusativ для «Wohin?» (Куда?).\nМини-тест: Переведите «Книга лежит на столе» (Dativ).",
+      "examples": [
+        "Das Buch liegt auf dem Tisch. (Wo?)",
+        "Ich lege das Buch auf den Tisch. (Wohin?)",
+        "Er ist in der Schule.",
+        "Häng das Bild an die Wand!"
+      ],
+      "tags": ["grammar", "a2", "a2.1", "praepositionen", "wechselpraepositionen"]
+    }
+  ]
+}

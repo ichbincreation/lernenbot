@@ -1,0 +1,44 @@
+Вот команды по порядку для вашего Mac:
+
+```bash
+cd /Users/daniltubalin/Desktop/LernenBot
+
+python3 -m venv .venv
+source .venv/bin/activate
+
+python3 -m pip install --upgrade pip
+pip install -r requirements.txt
+```
+
+Потом откройте файл [.env](/Users/daniltubalin/Desktop/LernenBot/.env) и вставьте токен:
+
+```env
+BOT_TOKEN=сюда_ваш_токен
+ADMIN_ID=
+TIMEZONE=Europe/Berlin
+DATABASE_PATH=data/lexibot.db
+EXPORTS_DIR=exports
+REMINDER_TIMES=09:00,14:00,20:00
+```
+
+Если `ADMIN_ID` не знаете, оставьте пустым. Тогда первый пользователь, который напишет боту `/start`, станет админом автоматически.
+
+Запуск бота:
+
+```bash
+source /Users/daniltubalin/Desktop/LernenBot/.venv/bin/activate
+cd /Users/daniltubalin/Desktop/LernenBot
+python3 main.py
+```
+
+Когда бот запустится:
+1. Откройте бота в Telegram.
+2. Отправьте `/start`.
+3. Отправьте `/template` или `/prompt`.
+4. Подготовьте `.json` файл.
+5. Просто отправьте этот `.json` боту.
+
+Если хотите, следующим сообщением я могу сразу написать вам:
+- как узнать `ADMIN_ID`
+- как подготовить первый JSON
+- как запускать бот одной короткой командой без ручной активации `venv`

@@ -1,0 +1,65 @@
+{
+  "words": [],
+  "grammar_topics": [
+    {
+      "title": "[A1.2] Винительный падеж (Akkusativ)",
+      "level": "A1",
+      "content": "Akkusativ отвечает на вопросы «Wen?» (Кого?) и «Was?» (Что?). Важно: артикль меняется только в мужском роде: der превращается в den (или einen / keinen). Средний и женский род не меняются. \nМини-тест: Переведите фразу «Я ищу ключ» (der Schlüssel).",
+      "examples": [
+        "Ich habe den Schlüssel.",
+        "Er sucht einen Tisch.",
+        "Wir kaufen das Buch.",
+        "Ich sehe die Frau."
+      ],
+      "tags": ["grammar", "a1", "a1.2", "akkusativ", "artikel"]
+    },
+    {
+      "title": "[A1.2] Модальные глаголы: können и wollen",
+      "level": "A1",
+      "content": "Модальный глагол выражает отношение к действию (способность или желание). Он стоит на 2-м месте, а основной глагол — в инфинитиве в самом конце предложения. \nМини-тест: Как сказать «Я хочу учить немецкий»?",
+      "examples": [
+        "Ich kann Deutsch sprechen.",
+        "Er will Pizza essen.",
+        "Wir können heute kommen.",
+        "Willst du mitmachen?"
+      ],
+      "tags": ["grammar", "a1", "a1.2", "verben", "modalverben"]
+    },
+    {
+      "title": "[A1.2] Предлоги с Akkusativ: für и ohne",
+      "level": "A1",
+      "content": "Предлоги 'für' (для) и 'ohne' (без) всегда требуют после себя винительного падежа (Akkusativ). \nМини-тест: Переведите «Это для моего папы» (der Vater).",
+      "examples": [
+        "Das Geschenk ist für dich.",
+        "Ich trinke Kaffee ohne Zucker.",
+        "Das ist für den Hund.",
+        "Ohne dich gehe ich не."
+      ],
+      "tags": ["grammar", "a1", "a1.2", "praepositionen", "akkusativ"]
+    },
+    {
+      "title": "[A1.2] Притяжательные артикли: mein, dein",
+      "level": "A1",
+      "content": "Указывают на принадлежность (мой, твой). Склоняются так же, как неопределенный артикль 'ein'. В Akkusativ мужской род получает окончание -en: meinen, deinen. \nМини-тест: Переведите «Я вижу твоего брата» (der Bruder).",
+      "examples": [
+        "Das ist mein Buch.",
+        "Wo ist deine Tasche?",
+        "Ich besuche meinen Bruder.",
+        "Ist это ваше Konto?"
+      ],
+      "tags": ["grammar", "a1", "a1.2", "possessivartikel", "pronomen"]
+    },
+    {
+      "title": "[A1.2] Повелительное наклонение (Imperativ)",
+      "level": "A1",
+      "content": "Используется для просьб, советов или приказов. Глагол всегда стоит на 1-м месте. В форме 'du' личное местоимение и окончание -st отбрасываются. \nМини-тест: Скажите другу «Иди домой!» (gehen).",
+      "examples": [
+        "Komm bitte!",
+        "Lern Deutsch!",
+        "Hört zu!",
+        "Machen Sie bitte das Fenster zu!"
+      ],
+      "tags": ["grammar", "a1", "a1.2", "imperativ", "satzbau"]
+    }
+  ]
+}

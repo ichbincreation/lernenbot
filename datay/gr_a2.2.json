@@ -1,0 +1,60 @@
+{
+  "words": [],
+  "grammar_topics": [
+    {
+      "title": "[A2.2] Придаточные предложения с weil и dass",
+      "level": "A2",
+      "content": "В придаточных предложениях с союзами 'weil' (потому что) и 'dass' (что) изменяемый глагол всегда уходит в самый конец предложения. \nМини-тест: Соедините фразы: Ich lerne Deutsch + (weil / ich / в Германии / leben / möchte).",
+      "examples": [
+        "Ich gehe ins Bett, weil ich müde bin.",
+        "Er sagt, dass он сегодня позже kommt.",
+        "Ich finde es gut, dass du Deutsch lernst."
+      ],
+      "tags": ["grammar", "a2", "a2.2", "nebensatz", "weil", "dass"]
+    },
+    {
+      "title": "[A2.2] Уступительные предложения с obwohl",
+      "level": "A2",
+      "content": "Союз 'obwohl' (хотя) используется для выражения противоречия. Как и в других придаточных, глагол ставится в самый конец предложения. \nМини-тест: Переведите: «Я иду гулять, хотя идет дождь» (regnen).",
+      "examples": [
+        "Ich gehe ins Bett, obwohl ich не müde bin.",
+        "Er arbeitet, obwohl он болен.",
+        "Wir kommen, obwohl wir мало времени haben."
+      ],
+      "tags": ["grammar", "a2", "a2.2", "nebensatz", "obwohl"]
+    },
+    {
+      "title": "[A2.2] Родительный падеж (Genitiv)",
+      "level": "A2",
+      "content": "Genitiv отвечает на вопрос 'Wessen?' (Чей?). Артикли меняются: der/das → des (+ окончание -s/-es у слова), die/Plural → der. \nМини-тест: Как сказать «номер (die Nummer) счета (das Konto)» в Genitiv?",
+      "examples": [
+        "Die Farbe des Sessels.",
+        "Die Lage der Wohnung.",
+        "Das Zimmer meines Kindes."
+      ],
+      "tags": ["grammar", "a2", "a2.2", "genitiv", "nomen"]
+    },
+    {
+      "title": "[A2.2] Предлог wegen + Genitiv",
+      "level": "A2",
+      "content": "Предлог 'wegen' (из-за) требует после себя падежа Genitiv. В разговорной речи часто используют Dativ, но в грамматике A2/B1 стандарт — Genitiv. \nМини-тест: Переведите: «Из-за дождя (der Regen) мы остались дома».",
+      "examples": [
+        "Wegen des Termins.",
+        "Wegen der Nachzahlung.",
+        "Wegen meiner Probleme."
+      ],
+      "tags": ["grammar", "a2", "a2.2", "praepositionen", "genitiv", "wegen"]
+    },
+    {
+      "title": "[A2.2] Инфинитив с zu (Infinitiv mit zu)",
+      "level": "A2",
+      "content": "Частица 'zu' ставится перед инфинитивом в конце предложения после определенных выражений (Es ist важно..., Lust/Zeit haben...). В отделяемых глаголах 'zu' ставится между приставкой и корнем. \nМини-тест: Дополните: Ich habe Zeit, (скачивать / herunterladen) die Datei.",
+      "examples": [
+        "Es ist важно, die Polizei zu informieren.",
+        "Ich habe Lust, aus dem Haus zu gehen.",
+        "Denkt daran, das Licht auszumachen."
+      ],
+      "tags": ["grammar", "a2", "a2.2", "infinitiv", "zu"]
+    }
+  ]
+}

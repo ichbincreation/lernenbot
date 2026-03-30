@@ -1,0 +1,62 @@
+{
+  "words": [
+    {
+      "word": "Festanstellung",
+      "article": "die",
+      "transcription": "фэстанштеллунг",
+      "translation": "постоянная работа",
+      "example": "Ich habe eine Festanstellung.",
+      "example_translation": "У меня есть постоянная работа.",
+      "grammar": "Существительное, die. Plural: Festanstellungen. Часто употребляется в теме трудоустройства.",
+      "related_grammar": [
+        "Порядок слов (Verb на 2 месте)"
+      ],
+      "notes": "Полезно для темы работы и собеседований.",
+      "source": "тетрадь 2, страница 14"
+    },
+    {
+      "word": "Kundendienst",
+      "article": "der",
+      "transcription": "кундендинст",
+      "translation": "служба поддержки",
+      "example": "Ich rufe den Kundendienst an.",
+      "example_translation": "Я звоню в службу поддержки.",
+      "grammar": "Существительное, der. Обычно без множественного числа.",
+      "related_grammar": [
+        "Отделяемые глаголы (Trennbare Verben)"
+      ],
+      "notes": "",
+      "source": "тетрадь 2, страница 15"
+    }
+  ],
+  "grammar_topics": [
+    {
+      "title": "Порядок слов (Verb на 2 месте)",
+      "level": "A1",
+      "content": "В обычном немецком предложении сказуемое стоит на втором месте, независимо от того, что стоит первым.",
+      "examples": [
+        "Ich habe eine Festanstellung.",
+        "Heute arbeite ich im Büro."
+      ],
+      "tags": [
+        "syntax",
+        "satzbau",
+        "a1"
+      ]
+    },
+    {
+      "title": "Отделяемые глаголы (Trennbare Verben)",
+      "level": "A2",
+      "content": "У некоторых глаголов приставка отделяется и уходит в конец предложения.",
+      "examples": [
+        "Ich rufe den Kundendienst an.",
+        "Er steht früh auf."
+      ],
+      "tags": [
+        "verb",
+        "trennbar",
+        "a2"
+      ]
+    }
+  ]
+}
